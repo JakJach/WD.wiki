@@ -1,8 +1,8 @@
-Wirtualny Dziekanat 
-Dokumentacja
+# Wirtualny Dziekanat 
+# Dokumentacja
 
 
-Technologie
+## Technologie
 
 Baza danych zostanie przygotowana w Microsoft SQL Server. Schemat bazy widoczny jest na rysunku 1.  przedstawiającym tabele i ich kolumny oraz relacje między nimi.
 Backend zostanie zaimplementowany w C# korzystając ze środowiska Visual Studio. Każda tabela w bazie danych będzie posiadała odpowiedni model w postaci klasy w C#.
@@ -14,16 +14,16 @@ Rys. 1- Schamat bazy danych.
 
 ***
 
-Funkcjonalności
+## Funkcjonalności
  
 Rejestracja użytkowników (100 osób)
 Logowanie (ilość równocześnie zalogowanych osób - 10)
 
-Student:
+### Student:
 1.	Sprawdzenie ocen końcowych
 2.	Dodanie pracy dyplomowej (wgranie pliku pracy, załączników i zatwierdzenie praw autorskich)
 3.	Dodanie projektu zaliczeniowego (wgranie wszystkich plików projektowych)
-Prowadzący:
+### Prowadzący:
 1.	Wpisanie ocen końcowych (dodanie do bazy oceny końcowej dla określonego studenta i przedmiotu)
 2.	Ocenienie pracy dyplomowej [promotor] (dodanie do bazy oceny i opinii promotora)
 3.	Ocenienie pracy dyplomowej [recenzent] (dodanie do bazy oceny i recenzji pracy)
@@ -32,7 +32,7 @@ Prowadzący:
 
 ***
 
-Kamienie milowe
+## Kamienie milowe
 
 1.	Wykonanie bazy danych przechowujących zaszyfrowane dane użytkowników min. 100
 2.	Połączenie projektu z bazą danych (sprawnie działające query do bazy)
@@ -45,7 +45,7 @@ Kamienie milowe
 
 ***
 
-Podział pracy
+## Podział pracy
  
 * 	Menadżer projektu:       Jakub Jachowicz
 * 	Front-end:               Alex Białas
