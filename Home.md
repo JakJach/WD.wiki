@@ -9,7 +9,7 @@ Backend zostanie zaimplementowany w C# korzystając ze środowiska Visual Studio
 Frontend będzie zaprojektowany przy użyciu HTML i CSS i zintegrowany w C# z pozostałymi modułami. 
 Dokumentacja projektu będzie stopniowo przygotowywana na podstawie aktualnych prac przy użyciu narzędzia Microsoft Word.
 
- ![](https://zapodaj.net/0add067a4cdd2.png.html)
+![](<a href=https://zapodaj.net/0add067a4cdd2.png.html>Schemat bazy danych</a>)
 Rys. 1- Schamat bazy danych. 
 
 ***
