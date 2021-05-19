@@ -14,12 +14,6 @@
 ||Password|Hasło logowania do systemu|
 ||Department|Nazwa wydziału|
 ||Role (isPromotor/isPreviewer)|Parametr opisujący funkcję użytkownika systemu (Promotor/Recenzent)|
-|University Employee|Name|Imię użytkownika|
-||Surname|Nazwisko użytkownika|
-||Email|E-mail konieczny do zalogowania się do systemu|
-||Password|Hasło logowania do systemu|
-||Department|Nazwa wydziału|
-||Role (isEmployee/isCommittee)|Parametr opisujący funkcję użytkownika systemu (Pracownik Uczelni/Komisja)|
 |Thesis|Title|Tytuł pracy dyplomowej
 ||Thesis Defences|Dane dotyczące obrony pracy|
 ||Student|Dane Studenta realizującego daną pracę |
@@ -32,7 +26,4 @@
 ||Status (isAccepted/isPublished/isTaken/isSubmitted/isDefended)|Status pracy dyplomowej (Zaakceptowana/Opublikowana/Przypisana do studenta/Złożona w systemie/Obroniona)|
 |Thesis Files|File Name|Nazwa pliku|
 ||Upload Date|Data dodania pliku|
-|Thesis Defense|Defence Date|Data obrony|
-||Commission Members|Dane członków komisji dyplomowej|
-||Grade|Ocena uzyskana z obrony|
 
